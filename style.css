@@ -8,9 +8,200 @@
 
 body {
     font-family: 'Poppins', sans-serif;
-    background-color: #f5f5f5;
+    background-color: #000;
 }
 
 html {
     scroll-behavior: smooth;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2% 4rem;
+}
+
+.nav-logo {
+    color: #f60909;
+    font-size: 0.8rem;
+    font-weight: bold;
+    user-select: none;
+}
+
+.nav-logo span {
+    color: #fff;
+}
+
+.nav-links ul {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+}
+
+.nav-links a {
+    display: inline-block;
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: bold;
+    transition: color 0.3s ease, transform 0.3s ease;
+    cursor: pointer;
+}
+
+.nav-links a:hover {
+    color: #ff0000;
+    transform: translateY(-3px) scale(1.05);
+}
+
+.nav-search input {
+    padding: 0.7rem 1.2rem;
+    border: #5f5f5f 1px solid;
+    border-radius: 20px;
+    background-color: #333;
+    color: #fff;
+    outline: none;
+}
+
+.nav-search input::placeholder {
+    color: #a6a3a3;
+    letter-spacing: 1px;
+}
+
+.hero {
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.2)), url('https://i.pinimg.com/1200x/8b/0f/be/8b0fbe82c3f5bb73eca9f557e8a9879c.jpg');
+    /* background-image: url('https://i.pinimg.com/1200x/8b/0f/be/8b0fbe82c3f5bb73eca9f557e8a9879c.jpg'); */
+    background-size: cover;
+    background-position: center;
+    min-height: 85vh;
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    padding: 4rem 8rem;
+    gap: 2rem;
+    justify-content: center;
+}
+
+.hero-content h2 {
+    font-size: 4rem;
+    color: #ffffff;
+    font-weight: 700;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    color: #ffffff;
+    font-weight: 400;
+    line-height: 1.5;
+    max-width: 650px;
+}
+
+.movie-info {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+}
+
+.movie-info span {
+    font-size: 1rem;
+    color: #ffffff;
+    font-weight: 400;
+}
+
+.hero-button {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.hero-button .primary-button {
+    padding: 0.7rem 1.5rem;
+    background-color: #f60909;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.hero-button .secondary-button {
+    padding: 0.7rem 1.5rem;
+    background-color: transparent;
+    color: #fff;
+    border: 2px solid #f60909;
+    border-radius: 5px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.hero-button .secondary-button:hover {
+    background-color: #f60909;
+    transform: translateY(-3px) scale(1.1);
+}
+
+.hero-button .primary-button:hover {
+    background-color: #ff0000;
+    transform: translateY(-3px) scale(1.1);
+}
+
+.trending-movies {
+    padding: 3rem 6rem;
+    /* background-color: #fff; */
+    color: #fff;
+}
+
+.trending-movies h2 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+}
+
+.movie-container{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 2rem;
+}
+
+.movie-card {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem;
+    background-color: #1e1e1e;
+    border-radius: 15px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.movie-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(81, 81, 81, 0.5);
+}
+
+.movie-card img{
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.movie-card h3 {
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.movie-card .movie-meta{
+    display: flex;
+    gap: 1rem;
+}
+
+.movie-card span {
+    font-size: 0.9rem;
+    color: #e8e3e3;
 }
