@@ -11,6 +11,9 @@
 <body>
 
     <header>
+
+        <!-- navigation bar -->
+
         <nav>
             <div class="nav-logo">
                 <h1><span>Movie</span>Browser</h1>
@@ -30,6 +33,8 @@
 
         </nav>
 
+        <!-- hero section -->
+
         <section class="hero">
             <div class="hero-content">
                 <h2>THE BATMAN</h2>
@@ -37,9 +42,8 @@
                     reiciendis voluptatibus autem eveniet voluptas atque delectus aspernatur vitae vero, consequuntur
                     labore?</p>
                 <div class="movie-info">
-                    <span class="movie-meta">Rating: 8.5/10</span>
-                    <span class="movie-meta">Release Year: 2023</span>
-                    <span class="movie-meta">Duration: 2h 15m</span>
+                    <span class="movie-meta" id="heroRating">Rating: 9  .5/10</span>
+                    <span class="movie-meta" id="heroRelease">Release Year: 2023</span>
                 </div>
                 <div class="hero-button">
                     <button class="primary-button">Watch Now</button>
@@ -48,54 +52,20 @@
             </div>
         </section>
 
+
+        <!-- Trending Movies Section -->
+
         <section class="trending-movies">
-            <h2>Trending Movies</h2>
-            <div class="movie-container">
-                <article class="movie-card">
-                    <img src="https://i.pinimg.com/1200x/8b/0f/be/8b0fbe82c3f5bb73eca9f557e8a9879c.jpg"
-                        alt="THE BATMAN">
-                    <h3>THE BATMAN</h3>
-                    <div class="movie-meta">
-                        <span>Rating: 8.5</span>
-                        <span>Release Year: 2023</span>
-                    </div>
-                </article>
-                <article class="movie-card">
-                    <img src="https://i.pinimg.com/1200x/8b/0f/be/8b0fbe82c3f5bb73eca9f557e8a9879c.jpg"
-                        alt="THE BATMAN">
-                    <h3>THE BATMAN</h3>
-                    <div class="movie-meta">
-                        <span>Rating: 8.5</span>
-                        <span>Release Year: 2023</span>
-                    </div>
-                </article>
-                <article class="movie-card">
-                    <img src="https://i.pinimg.com/1200x/8b/0f/be/8b0fbe82c3f5bb73eca9f557e8a9879c.jpg"
-                        alt="THE BATMAN">
-                    <h3>THE BATMAN</h3>
-                    <div class="movie-meta">
-                        <span>Rating: 8.5</span>
-                        <span>Release Year: 2023</span>
-                    </div>
-                </article>
-                <article class="movie-card">
-                    <img src="https://i.pinimg.com/1200x/8b/0f/be/8b0fbe82c3f5bb73eca9f557e8a9879c.jpg"
-                        alt="THE BATMAN">
-                    <h3>THE BATMAN</h3>
-                    <div class="movie-meta">
-                        <span>Rating: 8.5</span>
-                        <span>Release Year: 2023</span>
-                    </div>
-                </article>
-                <article class="movie-card">
-                    <img src="https://i.pinimg.com/1200x/8b/0f/be/8b0fbe82c3f5bb73eca9f557e8a9879c.jpg"
-                        alt="THE BATMAN">
-                    <h3>THE BATMAN</h3>
-                    <div class="movie-meta">
-                        <span>Rating: 8.5</span>
-                        <span>Release Year: 2023</span>
-                    </div>
-                </article>
+            <h2>Trending  Movies</h2>
+            <div class="movie-container" id="trendingMoviesContainer">
+            </div>
+        </section>
+ 
+        <!-- Popular Movies section -->
+         
+        <section class="popular-movies">
+            <h2>Popular Movies</h2>
+            <div class="movie-container" id="popularMoviesContainer">
             </div>
         </section>
     </header>

@@ -15,6 +15,8 @@ html {
     scroll-behavior: smooth;
 }
 
+/* navigation bar */
+
 nav {
     display: flex;
     justify-content: space-between;
@@ -68,11 +70,11 @@ nav {
     letter-spacing: 1px;
 }
 
+/* hero section */
+
 .hero {
-    background: linear-gradient(to right, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.2)), url('https://i.pinimg.com/1200x/8b/0f/be/8b0fbe82c3f5bb73eca9f557e8a9879c.jpg');
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.1)), url('https://i.pinimg.com/1200x/8b/0f/be/8b0fbe82c3f5bb73eca9f557e8a9879c.jpg');
     /* background-image: url('https://i.pinimg.com/1200x/8b/0f/be/8b0fbe82c3f5bb73eca9f557e8a9879c.jpg'); */
-    background-size: cover;
-    background-position: center;
     min-height: 85vh;
 }
 
@@ -150,8 +152,10 @@ nav {
     transform: translateY(-3px) scale(1.1);
 }
 
+/* trending movies */
+
 .trending-movies {
-    padding: 3rem 6rem;
+    padding: 2rem 6rem;
     /* background-color: #fff; */
     color: #fff;
 }
@@ -161,9 +165,11 @@ nav {
     margin-bottom: 2rem;
 }
 
+/* movie cards and container */
+
 .movie-container{
     display: grid;
-    grid-template-columns: repeat(4,1fr);
+    grid-template-columns: repeat(5,1fr);
     gap: 2rem;
 }
 
@@ -187,7 +193,10 @@ nav {
 .movie-card img{
     display: block;
     width: 100%;
+    max-height: 320px;
+    object-fit: contain;
     height: auto;
+    margin: 0 auto;
     border-radius: 10px;
 }
 
@@ -204,4 +213,17 @@ nav {
 .movie-card span {
     font-size: 0.9rem;
     color: #e8e3e3;
+}
+
+/* popular movies */
+
+.popular-movies {
+    padding: 2rem 6rem;
+    /* background-color: #fff; */
+    color: #fff;
+}
+
+.popular-movies h2 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
 }
