@@ -93,7 +93,7 @@ searchInput.addEventListener("input", async () => {
 async function getMovies(path, container) {
     try {
         const response = await fetch(`${BASE_URL}${path}`);
-
+        
         if (!response.ok) {
             throw new Error("Failed to fetch movies");
         }
